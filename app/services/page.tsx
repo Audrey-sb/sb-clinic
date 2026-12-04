@@ -18,12 +18,12 @@ export default function ServicesPage() {
 
       <button
         onClick={() => setShowPrices(!showPrices)}
-        className="mt-4 rounded bg-blue-600 px-4 py-2 text-white"
+        className="mt-4 rounded bg-blue-600 px-4 py-2 text-white hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-400"
       >
         {showPrices ? "Hide prices" : "Show prices"}
       </button>
 
-      <div className="mt-6 grid gap-6 md:grid-cols-3">
+      <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {services.map((service) => (
           <ServiceCard
             key={service.name}
