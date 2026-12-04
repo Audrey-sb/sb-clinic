@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function Home() {
   return (
     <section className="mx-auto max-w-5xl p-6 py-16 text-center">
-      <p className="text-sm font-bold text-blue-600">WELCOME TO PARKSIDE DENTAL Clinic(small change)</p>
+      <p className="text-sm font-bold text-blue-600">WELCOME TO PARKSIDE DENTAL</p>
       <h1 className="mt-3 text-3xl md:text-4xl lg:text-5xl font-bold text-blue-900">
         Your Smile Deserves the Best Care
       </h1>
