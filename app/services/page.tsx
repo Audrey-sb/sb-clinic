@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { motion } from "motion/react";
 import ServiceCard from "../../components/ServiceCard";
 
 const services = [
@@ -8,6 +9,12 @@ const services = [
   { name: "Cosmetic Dentistry", description: "Whitening and smile makeovers.", price: 350 },
   { name: "Restorative Dentistry", description: "Fillings, crowns and repairs.", price: 180 },
 ];
+
+const listVariants = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.5
+   } }, 
+};
 
 export default function ServicesPage() {
   const [showPrices, setShowPrices] = useState(false);
@@ -23,7 +30,12 @@ export default function ServicesPage() {
         {showPrices ? "Hide prices" : "Show prices"}
       </button>
 
-      <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <motion.div
+        className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+        variants={listVariants}
+        initial="hidden"
+        animate="show"
+      >
         {services.map((service) => (
           <ServiceCard
             key={service.name}
@@ -33,7 +45,7 @@ export default function ServicesPage() {
             showPrice={showPrices}
           />
         ))}
-      </div>
+      </motion.div>
     </div>
   );
 }
