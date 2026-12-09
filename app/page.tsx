@@ -4,6 +4,8 @@ import Link from "next/link";
 import { motion } from "motion/react";
 import FadeSection from "../components/FadeSection";
 import BookModal from "../components/BookModal";
+import HowItWorks from "../components/HowItWorks";
+
 export default function Home() {
   return (
     <>
@@ -27,8 +29,10 @@ export default function Home() {
             View Our Services
           </Link>
         </motion.div>
-                <BookModal />
+        <BookModal />
       </section>
+
+      <HowItWorks />
 
       <FadeSection className="mx-auto max-w-5xl p-6 py-32 text-center">
         <h2 className="text-2xl font-bold text-blue-900">Why Choose Us</h2>
