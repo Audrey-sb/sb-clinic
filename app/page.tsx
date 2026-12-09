@@ -6,6 +6,7 @@ import FadeSection from "../components/FadeSection";
 import BookModal from "../components/BookModal";
 import HowItWorks from "../components/HowItWorks";
 import MeetReceptionist from "../components/MeetReceptionist";
+import AskClinic from "../components/AskClinic";
 export default function Home() {
   return (
     <>
@@ -35,6 +36,8 @@ export default function Home() {
       <HowItWorks />
 
       <MeetReceptionist />
+
+      <AskClinic />
 
       <FadeSection className="mx-auto max-w-5xl p-6 py-32 text-center">
         <h2 className="text-2xl font-bold text-blue-900">Why Choose Us</h2>
