@@ -22,3 +22,8 @@ How AI is used in this project. All clinic data is fictional.
 - Ask before adding a new package.
 ## Changes I rejected or fixed
 -changed answer of Can you give dental advice online? from one of our dentists to our team.
+# Prompt for meet the team
+- add a 'Meet the team' section to sb-clinic: 3 fictional dentists, each with name, role, short bio and a photo placeholder, responsive and styled with Tailwind.
+- AI changed components/HowItWorks.tsx components/ServiceCard.tsx components/TeamSection.tsx app/page.tsx
+- I changed the placeholder size as in the 1st draft it was way huge
+- learnt planning with ai and inspecting from a pr preview 
