@@ -8,6 +8,7 @@ import HowItWorks from "../components/HowItWorks";
 import MeetReceptionist from "../components/MeetReceptionist";
 import AskClinic from "../components/AskClinic";
 import FaqAccordion from "../components/FaqAccordion";
+import TeamSection from "../components/TeamSection";
 export default function Home() {
   return (
     <>
@@ -58,6 +59,8 @@ export default function Home() {
           Friendly dentists, modern equipment and appointments that fit your schedule.
         </p>
       </FadeSection>
+
+      <TeamSection />
 
       <FadeSection className="mx-auto max-w-5xl p-6 py-32 text-center">
         <h2 className="text-2xl font-bold text-blue-900">Opening Hours</h2>
