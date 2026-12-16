@@ -1,0 +1,22 @@
+# AI usage
+
+How AI is used in this project. All clinic data is fictional.
+
+## In the product
+
+- The "Ask the clinic" chat box on the home page calls the Anthropic API through `app/api/chat/route.ts`. The receptionist's system prompt is in `lib/prompts/receptionist.ts`.
+- The bot answers only about opening hours, services and listed prices, location and how to book. It gives no medical advice, tells people to call 000 in an emergency, and cannot book appointments.
+- Test conversations for the chat are recorded in `PROMPTS.md`.
+- The API key (`ANTHROPIC_API_KEY`) is read server-side from `.env.local` or the host's environment variables. It is never committed.
+
+## In development
+
+- Claude Code is used as a coding assistant in this repository. Project guidance for it is in `CLAUDE.md`.
+- Commits that include Claude's changes carry a `Co-Authored-By` line or say so in the message.
+- Claude-assisted changes include the booking API routes (`app/api/availability`, `app/api/book`, `lib/booking.ts`), the home page "Book now" button and the FAQ accordion (`components/FaqAccordion.tsx`).
+
+## Rules for AI-assisted work
+
+- Fictional data only.
+- Never commit secrets or `.env*` files.
+- Ask before adding a new package.

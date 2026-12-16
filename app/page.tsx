@@ -7,6 +7,7 @@ import BookModal from "../components/BookModal";
 import HowItWorks from "../components/HowItWorks";
 import MeetReceptionist from "../components/MeetReceptionist";
 import AskClinic from "../components/AskClinic";
+import FaqAccordion from "../components/FaqAccordion";
 export default function Home() {
   return (
     <>
@@ -64,6 +65,8 @@ export default function Home() {
         <p className="text-gray-600">Saturday: 10:00 AM to 4:00 PM</p>
         <p className="text-gray-600">Sunday: Closed</p>
       </FadeSection>
+
+      <FaqAccordion />
     </>
   );
 }
