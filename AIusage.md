@@ -20,3 +20,5 @@ How AI is used in this project. All clinic data is fictional.
 - Fictional data only.
 - Never commit secrets or `.env*` files.
 - Ask before adding a new package.
+## Changes I rejected or fixed
+-changed answer of Can you give dental advice online? from one of our dentists to our team.
