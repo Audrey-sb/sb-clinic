@@ -39,7 +39,7 @@ export default function Home() {
             href="/contact"
             className="inline-block rounded bg-blue-600 px-6 py-3 text-white hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-400"
           >
-            Book now
+            Book now online
           </Link>
         </motion.div>
         <BookModal />
